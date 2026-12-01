@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мастерская вязанных игрушек</title>
+    <link type="image/png" href="img/logo.png" rel="icon">
+    <link rel="stylesheet" href="style.css"> 
+    <script type="text/javascript" src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+        <img src="img/logo.png" alt="Логотип">
+    </div>
+    <h1 class="site-title">Мастерская вязаных игрушек</h1>
+    <nav>
+        <ul>
+            <li><a href="#section1">О нас</a></li>
+            <li><a href="#section2">Каталог</a></li>
+            <li><a href="#section3">Заказать</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <div class="slider-container">
+      <div class="slider">
+        <img src="img/1.jpg" onclick="openFullscreenImage(this)" alt="Игрушка 1">
+        <img src="img/2.jpg" onclick="openFullscreenImage(this)" alt="Игрушка 2">
+        <img src="img/3.jpg" onclick="openFullscreenImage(this)" alt="Игрушка 3">
+        <img src="img/4.jpg" onclick="openFullscreenImage(this)" alt="Игрушка 4">
+      </div>
+      <button class="prev-button" aria-label="Посмотреть предыдущий слайд">&lt;</button>
+      <button class="next-button" aria-label="Посмотреть следующий слайд">&gt;</button>  
+  </div>
+
+  <section id="section1">
+    <div class="text_o_nas">
+      <h1>О моей мастерской:</h1>
+      <p>Добро пожаловать в мир тепла и уюта! Каждая игрушка на этом сайте связана вручную с любовью и вниманием к мельчайшим деталям.</p>
+      <p>Я использую только гипоаллергенную детскую пряжу (плюш и полухлопок) и безопасные глазки на прочном креплении, поэтому игрушки отлично подходят даже для самых маленьких.</p>
+      <p>Вы можете выбрать готового друга из каталога ниже или заказать игрушку по вашему индивидуальному пожеланию и любимой цветовой гамме.</p>
+    </div>
+  </section>
+
+  <section id="section2">
+    <div class="column-container">
+      <div class="column">
+          <h2>Плюшевый мишка Тедди</h2>
+          <img src="img/5.jpg" class="pic" onclick="openFullscreenImage(this)" alt="Мишка">
+          <p>Мягкий мишка из нежнейшей плюшевой пряжи. Рост 28 см. Идеальный друг для сна и обнимашек. Цена: 1500 руб.</p>
+          <button type="button" class="order-btn" onclick="selectToy('Плюшевый мишка Тедди (1500 руб.)')">Заказать</button>
+      </div>
+      <div class="column">
+          <h2>Маленький мишка</h2>
+          <img src="img/6.jpg" class="pic" onclick="openFullscreenImage(this)" alt="Маленький мишка">
+          <p>Маленький мишка. Подойдет в качестве маленького подарка или брелока на рюкзак. Цена: 600 руб.</p>
+          <button type="button" class="order-btn" onclick="selectToy('Маленький мишка (600 руб.)')">Заказать</button>
+      </div>
+      <div class="column">
+          <h2>Грибочек-антистресс</h2>
+          <img src="img/7.jpg" class="pic" onclick="openFullscreenImage(this)" alt="Грибочек-антистресс">
+          <p>Маленькая игрушка-антистресс. Всегда можно взять с собой. Связан крючком, наполнитель — гипоаллергенный холлофайбер. Цена: 250 руб.</p>
+          <button type="button" class="order-btn" onclick="selectToy('Грибочек-антистресс (250 руб.)')">Заказать</button>
+      </div>
+    </div>
+    <div class="column-container">
+      <div class="column">
+          <h2>Плюшевая пчелка</h2>
+          <img src="img/8.jpg" class="pic" onclick="openFullscreenImage(this)" alt="Плюшевая пчелка">
+          <p>Карманная пчелка. Отлично подойдет в качестве милого подарка или брелока на рюкзак. Цена: 450 руб.</p>
+          <button type="button" class="order-btn" onclick="selectToy('Плюшевая пчелка (450 руб.)')">Заказать</button>
+      </div>
+      <div class="column">
+          <h2>Плюшевый грибочек</h2>
+          <img src="img/9.jpg" class="pic" onclick="openFullscreenImage(this)" alt="Плюшевый грибочек">
+          <p>Мягкая игрушка-антистресс в виде милого грибочка. Очень приятная на ощупь, можно стирать в машинке. Цена: 450 руб.</p>
+          <button type="button" class="order-btn" onclick="selectToy('Плюшевый грибочек (450 руб.)')">Заказать</button>
+      </div>
+      <div class="column">
+          <h2>Аксолотль</h2>
+          <img src="img/10.jpg" class="pic" onclick="openFullscreenImage(this)" alt="Аксолотль">
+          <p>Морской житель в пастельных тонах. Станет главным украшением детской комнаты. Цена: 600 руб.</p>
+          <button type="button" class="order-btn" onclick="selectToy('Аксолотль (600 руб.)')">Заказать</button>
+      </div>
+    </div>
+
+    <div id="fullscreen-container" class="hidden">
+      <span class="close-button" onclick="closeFullscreenImage()">&times;</span>
+      <img src="" alt="Полноэкранное изображение" id="fullscreen-image">
+    </div>
+  </section>
+
+  <!-- 5. ФОРМА ОБРАТНОЙ СВЯЗИ И ЗАКАЗА -->
+  <section id="section3">
+        <form class="obratnuj-zvonok" autocomplete="off" action="https://web3forms.com" method="post">
+            <div class="form-zvonok">
+            <input type="hidden" name="access_key" value="35f080a2-de6b-470d-bf26-943bcd2fad60">
+            <input type="hidden" name="subject" value="Новый заказ вязаной игрушки!">
+    
+            <div>
+                <label>Ваше имя <span>*</span></label>
+                <input type="text" name="name" required>
+            </div>
+            <div>
+                <label>Номер телефона или Telegram <span>*</span></label>
+                <input type="text" name="phone" required>
+            </div>
+            <div>
+                <label>Какую игрушку хотите заказать?</label>
+                <input type="text" name="message">
+            </div>
+            <div>
+                <label>Введите код с экрана <span>*</span></label>
+                <div class="captcha-box">
+                <span id="captcha-code"></span>
+                <button type="button" id="refresh-captcha" title="Обновить код">&#x21bb;</button>
+                </div>
+                <input type="text" id="captcha-input" name="capcha" placeholder="Введите код" required>
+            </div>
+            <input class="bot-send-mail" type="submit" value="Послать заявку">
+            </div>
+        </form>
+    </section>
+  <button id="scrollToTopButton">Вверх</button>
+
+
+  <footer>
+    <div class="social-icons">
+      <a href="https://t.me/amigyrymi_bee" target="_blank" class="social-icon"><img src="img/tg.webp" alt="Tg"></a>
+      <a href="https://vk.ru/purposeful_may" target="_blank" class="social-icon"><img src="img/vk.png" alt="Vk"></a>
+    </div>
+  </footer>
+
+</body>
+</html>
