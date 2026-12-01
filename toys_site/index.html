@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Мастерская вязанных игрушек</title>
+    <title>Мастерская вязаных игрушек</title>
     <link type="image/png" href="img/logo.png" rel="icon">
     <link rel="stylesheet" href="style.css"> 
     <script type="text/javascript" src="app.js" defer></script>
@@ -93,10 +93,11 @@
 
   <!-- 5. ФОРМА ОБРАТНОЙ СВЯЗИ И ЗАКАЗА -->
   <section id="section3">
-        <form class="obratnuj-zvonok" autocomplete="off" action="https://web3forms.com" method="post">
+        <form class="obratnuj-zvonok" autocomplete="off" action="https://api.web3forms.com/submit" method="post">
             <div class="form-zvonok">
             <input type="hidden" name="access_key" value="35f080a2-de6b-470d-bf26-943bcd2fad60">
             <input type="hidden" name="subject" value="Новый заказ вязаной игрушки!">
+            <input type="hidden" name="redirect" value="https://github.io">
     
             <div>
                 <label>Ваше имя <span>*</span></label>
@@ -123,7 +124,6 @@
         </form>
     </section>
   <button id="scrollToTopButton">Вверх</button>
-
 
   <footer>
     <div class="social-icons">
